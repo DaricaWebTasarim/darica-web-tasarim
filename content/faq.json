@@ -1,0 +1,82 @@
+[
+  {
+    "id": "faq-1",
+    "question": "Darıca'da web tasarım hizmeti alan işletmeler hangi sektörlerden?",
+    "answer": "Darıca'nın sanayi ve ticaret yapısı nedeniyle üretim tesisleri, lojistik firmaları, inşaat şirketleri, otomotiv bayileri, sağlık kuruluşları, eğitim kurumları ve perakende mağazaları dijital çözümlerimizden faydalanıyor. Her sektöre özel kurumsal web siteleri, e-ticaret platformları, randevu sistemleri ve özel yazılım çözümleri geliştiriyoruz.",
+    "category": "Darıca",
+    "active": true,
+    "order": 1
+  },
+  {
+    "id": "faq-2",
+    "question": "Darıca'nın hangi mahallelerinde hizmet veriyorsunuz?",
+    "answer": "Kazımkarabekir, Osmangazi, Bağlarbaşı, Nenehatun, Sırasöğütler, Abdi İpekçi, Emek, Cami, Piri Reis, Bayramoğlu, Yeni, Zincirlikuyu, Yalı ve Fevziçakmak mahallelerinin tamamında web tasarım, yazılım geliştirme, SEO ve hosting hizmetleri sunuyoruz. Her mahalle için özel yerel SEO stratejileri uyguluyoruz.",
+    "category": "Darıca",
+    "active": true,
+    "order": 2
+  },
+  {
+    "id": "faq-3",
+    "question": "Darıca'da yerel SEO çalışmaları nasıl yapılıyor?",
+    "answer": "Mahalle bazlı anahtar kelime stratejileri, Google İşletme Profili optimizasyonu, yerel dizin kayıtları ve NAP tutarlılığı sağlıyoruz. 'Darıca web tasarım', mahalle adı + hizmet kombinasyonları hedefleniyor. Müşteri yorum yönetimi, yerel backlink stratejileri ve konum bazlı içerik üretimi organik görünürlüğü artırıyor. Yakınımda aramaları için optimizasyon yapılıyor.",
+    "category": "SEO",
+    "active": true,
+    "order": 3
+  },
+  {
+    "id": "faq-4",
+    "question": "Web sitesi teslim süreleri ne kadar?",
+    "answer": "Kurumsal tanıtım sitesi 2-3 hafta, e-ticaret platformu 4-6 hafta, özel yazılım projeleri 8-12 hafta sürmektedir. Proje yönetim sistemiyle tüm aşamalar şeffaf takip edilir: tasarım onayı, içerik hazırlığı, geliştirme, test ve yayınlama. Haftalık ilerleme raporları, demo sunumları ve revizyon hakları mevcuttur. Darıca'da yerinde toplantı imkanı sunulmaktadır.",
+    "category": "Proje Yönetimi",
+    "active": true,
+    "order": 4
+  },
+  {
+    "id": "faq-5",
+    "question": "E-ticaret sitesi için hangi ödeme sistemleri entegre edilir?",
+    "answer": "Sanal POS entegrasyonları (tüm bankalar), iyzico, PayTR gibi ödeme altyapıları, 3D Secure güvenlik, taksit seçenekleri ve kapıda ödeme sistemleri kurulur. Kargo entegrasyonları: Aras, MNG, Yurtiçi, PTT, Sürat kargo otomatik gönderi oluşturma, barkod yazdırma ve takip numarası bildirimi içerir. Darıca ve Kocaeli için hızlı teslimat seçenekleri mevcuttur.",
+    "category": "E-Ticaret",
+    "active": true,
+    "order": 5
+  },
+  {
+    "id": "faq-6",
+    "question": "Hosting ve domain hizmetleri neler içerir?",
+    "answer": ".com.tr, .com ve sektörel uzantılar için domain tescili, Türkiye veri merkezlerinde SSD hosting, SSL sertifikası, otomatik günlük yedekleme, 7/24 teknik destek ve kurumsal e-posta hesapları sunulur. VPS ve cloud hosting seçenekleri yüksek trafikli siteler için mevcuttur. Darıca'daki firmaların düşük gecikme süresi için yerel sunucu altyapısı kullanılır.",
+    "category": "Hosting",
+    "active": true,
+    "order": 6
+  },
+  {
+    "id": "faq-7",
+    "question": "Mevcut web sitesi yenileme hizmeti veriyor musunuz?",
+    "answer": "Eski tasarım, yavaş yükleme, mobil uyumsuzluk veya güvenlik açıkları olan web siteleri modern teknolojilerle yenilenir. Mevcut içerik ve SEO değerleri korunarak Next.js, React gibi güncel altyapılara geçiş yapılır. Google Analytics verileri, domain ve hosting transferi sorunsuz gerçekleştirilir. Darıca'daki firmaların dijital dönüşüm süreçlerinde danışmanlık ve uygulama desteği sağlanır.",
+    "category": "Yenileme",
+    "active": true,
+    "order": 7
+  },
+  {
+    "id": "faq-8",
+    "question": "Özel yazılım geliştirme hizmetleri nelerdir?",
+    "answer": "E-ticaret platformları, CRM yazılımları, randevu sistemleri, stok yönetimi, muhasebe entegrasyonları, API geliştirme ve mobil uygulama backend hizmetleri sunulur. React, Next.js, Node.js gibi modern teknolojiler kullanılır. Darıca'daki işletmelerin iş süreçlerine özel yazılım çözümleri geliştirilir. Mevcut sistemlerle entegrasyon sağlanır.",
+    "category": "Yazılım",
+    "active": true,
+    "order": 8
+  },
+  {
+    "id": "faq-9",
+    "question": "Teslim sonrası destek ve bakım hizmetleri nelerdir?",
+    "answer": "7/24 teknik destek, düzenli güvenlik güncellemeleri, otomatik yedekleme, performans izleme ve hata giderme hizmetleri sunulur. Admin paneli eğitimi, içerik yönetimi desteği ve küçük değişiklikler ilk 3 ay ücretsizdir. Aylık bakım paketleri: içerik güncellemesi, SEO raporları, Google Analytics analizi ve öncelikli destek içerir. Darıca'da yerinde teknik destek imkanı mevcuttur.",
+    "category": "Destek",
+    "active": true,
+    "order": 9
+  },
+  {
+    "id": "faq-10",
+    "question": "Web tasarım fiyatları nasıl belirlenir?",
+    "answer": "Fiyatlandırma, projenin kapsamına göre belirlenir. Kurumsal tanıtım siteleri, e-ticaret platformları, özel yazılım projeleri farklı bütçe aralıklarına sahiptir. Sayfa sayısı, özel tasarım gereksinimleri, entegrasyonlar ve ek özellikler fiyatı etkiler. Darıca'daki işletmeler için özel paket fiyatları ve ödeme planları sunulur. Detaylı fiyat teklifi için iletişime geçilmelidir.",
+    "category": "Fiyatlandırma",
+    "active": true,
+    "order": 10
+  }
+]

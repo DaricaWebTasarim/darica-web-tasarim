@@ -1,0 +1,206 @@
+{
+  "homepage": {
+    "hero": {
+      "title": "Darıca Web Tasarım",
+      "subtitle": "Darıca Web Tasarım Ajansı, yerel görünürlüğü güçlendiren, satış odaklı arayüzler, performanslı yazılım altyapısı ve sürdürülebilir SEO planlarıyla markalara kalıcı dijital ivme kazandırır.",
+      "whatsappText": "WhatsApp Destek",
+      "phoneText": "0 545 181 4040",
+      "cta": {
+        "primary": null,
+        "secondary": null
+      }
+    },
+    "seoContent1": "<p>Darıca Web Tasarım Ajansı, dijital vitrini yalnızca estetik bir alan olarak ele almaz. İlk temas anını, güven oluşturan bir ticari zemin olarak konumlandırır. Bu nedenle sayfa kurgusu, kullanıcı davranışı, içerik akışı, hız metriği ve dönüşüm hedefi aynı çerçevede değerlendirilir. Darıca içinde hizmet arayan işletmeler için hazırlanan yapılarda mahalle bazlı arama niyeti, mobil deneyim, açık teklif akışı ve güçlü teknik kurgu birlikte düşünülür. Böylece ziyaretçi, kararsız kalmadan sayfa içinde ilerler ve markayla temas kurma eşiği belirgin biçimde düşer.</p>\n\n<p>İkinci adımda görünürlük başlar. Arama motorlarının ilk taramada algıladığı metin yapısı, başlık hiyerarşisi, bağlantı düzeni ve kod temizliği doğrudan önem taşır. Darıca odaklı kurulan sayfalarda yalnızca kelime yerleşimi değil, sorgu niyetiyle sayfa vaadi arasındaki uyum da gözetilir. Web tasarım, yazılım, SEO, hosting ve kurumsal e-posta gibi başlıklar tek bir çatı altında dengeli biçimde işlendiğinde, site yalnızca şık görünmez; daha hızlı açılır, daha net anlaşılır ve daha güçlü teklif üretir.</p>",
+    "services": {
+      "title": "Hizmetlerimiz",
+      "subtitle": "Dijital varlığınızı büyüten stratejik tasarım, yazılım ve görünürlük çözümleri sunulur.",
+      "description": "Her hizmet başlığı, hedef kitlenize uygun dönüşüm senaryosu, teknik yeterlilik ve sürdürülebilir büyüme odağıyla planlanır; estetik kadar hız, güvenlik ve ölçüm de gözetilir."
+    },
+    "process": {
+      "title": "Nasıl Çalışırız?",
+      "subtitle": "Net aşamalar, kontrollü ilerleme ve ölçülebilir teslim disiplini her projede eksiksiz uygulanır.",
+      "description": "Süreç akışı, belirsizlik bırakmadan ilerler; her adımda takvim, sorumluluk, çıktı ve kalite eşiği açık biçimde tanımlanır. Böylece kararlar hızlanır, teslim standardı korunur, proje içi iletişim gereksiz yük üretmez.",
+      "steps": [
+        {
+          "title": "Analiz",
+          "description": "İhtiyaçlar, hedefler ve rakip görünürlüğü birlikte önce netleştirilir."
+        },
+        {
+          "title": "Planlama",
+          "description": "Sayfa yapısı, içerik akışı ve işlev şeması dikkatle belirlenir."
+        },
+        {
+          "title": "Üretim",
+          "description": "Arayüzler kodlanır, hız testleri uygulanır, revizeler dikkatle işlenir."
+        },
+        {
+          "title": "Yayın",
+          "description": "Yayın sonrası ölçüm araçları kurulur, performans düzenli biçimde izlenir."
+        }
+      ]
+    },
+    "features": {
+      "title": "Neden Darıca Web Tasarım?",
+      "subtitle": "Yerel içgörü, teknik yetkinlik ve ticari odak tek hatta birleşir.",
+      "description": "Tercih nedeni yalnızca tasarım değildir; karar mekanizmasını hızlandıran yapı, arama görünürlüğünü güçlendiren teknik zemin ve işletme hedefleriyle uyumlu dijital kurgu sunulur. Her sayfada aynı titizlik korunur.",
+      "items": [
+        {
+          "title": "Yerel Odak",
+          "description": "Darıca kullanıcı davranışı, mahalle bazlı arama niyetiyle birlikte doğru okunur."
+        },
+        {
+          "title": "Hız Mimarisi",
+          "description": "Kod yapısı, yüklenme sürelerini düşüren performans kurallarıyla baştan şekillenir."
+        },
+        {
+          "title": "SEO Disiplini",
+          "description": "Başlık, şema, içerik akışı ve teknik sinyaller uyumlu biçimde temelden kurulur."
+        },
+        {
+          "title": "Şeffaf Süreç",
+          "description": "Takvim, revize sınırı ve teslim kapsamı ilk anda tam netleşir."
+        },
+        {
+          "title": "Güvenlik Katmanı",
+          "description": "Formlar, yönetim paneli ve sunucu ayarları risk azaltacak biçimde yapılandırılır."
+        },
+        {
+          "title": "Ölçüm Desteği",
+          "description": "Ziyaret, dönüşüm ve kaynak verileri doğru araçlarla düzenli takip edilir."
+        }
+      ]
+    },
+    "pricing": {
+      "title": "Darıca Web Tasarım Fiyatları",
+      "subtitle": "Fiyatlar, proje kapsamı ve teknik ihtiyaç düzeyine göre net belirlenir.",
+      "description": "Tek sayfa tanıtım, kurumsal site, özel panel ya da e-ticaret yapısı; istenen modül, içerik yoğunluğu ve entegrasyon gereksinimine göre ayrı bütçe çerçevesiyle değerlendirilir, başlangıçta net tablo sunulur."
+    },
+    "technologies": {
+      "title": "Teknolojiler",
+      "subtitle": "Geliştirme süreci, çağdaş araçlar ve sağlam altyapılarla desteklenir.",
+      "description": "Seçilen teknoloji yığını, yalnızca popülerlik ölçüsüyle belirlenmez; bakım kolaylığı, güvenlik seviyesi, ölçeklenme ihtiyacı ve proje hedefleri aynı denklem içinde değerlendirilir. Uzun vadeli maliyet dengesi de ayrıca gözetilir."
+    },
+    "reviews": {
+      "title": "Müşteri Yorumları",
+      "subtitle": "Gerçek geri bildirimler, iş kalitesinin sahadaki karşılığını gösterir."
+    },
+    "regions": {
+      "title": "Hizmet Bölgeleri",
+      "subtitle": "Darıca genelinde mahalle bazlı dijital ihtiyaçlar için erişilebilir, planlı ve hızlı destek sunulur.",
+      "description": "İlçenin tüm mahalleleri aynı şablonla ele alınmaz; ticari yoğunluk, hedef kitle profili, rekabet seviyesi ve yerel arama davranışı ayrı değerlendirilir. Böylece sayfalar, daraltılmış niyetlere daha güçlü karşılık üretir; harita düzeni ve içerik planı buna göre kurulur."
+    },
+    "faq": {
+      "title": "Sıkça Sorulan Sorular",
+      "subtitle": "Karar sürecini hızlandıran temel sorulara açık yanıtlar sunulur."
+    },
+    "seoContent2": "<p><strong><em><u>Web Tasarım Darıca</u></em></strong> odağında hazırlanan bir dijital yapı, yalnızca vitrin etkisi taşımaz. Ticari güven, yerel görünürlük, hızlı erişim ve açık teklif akışı aynı düzlemde kurulduğunda sayfa gerçek değer üretir. İlçe içinde hizmet arayan kullanıcı, gereksiz metin kalabalığıyla değil, doğru kurgulanmış bilgiyle ilerlemek ister. Bu nedenle ilk temas alanları, mobil okunabilirlik, başlık düzeni, içerik yoğunluğu ve teknik zemin tek merkezden planlanmalıdır. <strong>Karar hızını artıran net sayfalar</strong>, arama motoru açısından da daha güçlü sinyal üretir.</p><p>Bir başka kritik başlık da sürdürülebilirliktir. Yayına alınan site, yalnızca açılıyor olmasıyla yeterli kabul edilemez. İçerik güncelleme kolaylığı, güvenlik seviyesi, ölçüm araçları, form performansı ve sunucu uyumu doğrudan etki yaratır. <em>İlk bakışta sade görünen</em> bir arayüzün arkasında, dikkatle kurulmuş bilgi mimarisi yer almalıdır. <u>Yerel sorgu niyeti</u> dikkate alınmadan hazırlanan sayfalar çoğu zaman dönüşüm kaybeder. Darıca merkezli bir işletme için doğru dijital zemin, estetikle teknik yeterliliği aynı hatta buluşturur.</p><h2>Darıca Kurumsal Web Tasarım</h2><p>Kurumsal görünüm, yalnızca logo yerleşimi ve renk dengesiyle tanımlanmaz. Asıl belirleyici unsur, markanın nasıl algılandığıdır. Darıca içinde faaliyet gösteren şirketler için hazırlanan kurumsal sitelerde, güven oluşturan metin yapısı, referans gösterimi, iletişim akışı ve hizmet sunumu dikkatle kurgulanmalıdır. Ana sayfadan teklif alanına kadar her bölüm, ziyaretçiyi gereksiz yorulmadan ilerletmelidir. <strong>Kurumsal itibar dijitalde başlar</strong>. Bu nedenle tipografi seçimi, boşluk kullanımı, mobil düzen ve içerik hiyerarşisi birbirini tamamlayan bir sistem halinde düşünülmelidir.</p><h2>Web Tasarım Darıca</h2><p>Darıca odaklı web tasarım çalışmaları, yalnızca ilçe ismini başlıklara yerleştirmekle değer kazanmaz. Esas farkı oluşturan unsur, kullanıcı niyetini doğru okumaktır. Biri hizmet almak ister, diğeri fiyat arar, bir başkası referans görmek ister. Sayfa kurgusu bu farklı beklentilere yanıt vermelidir. <em>Doğru yapı kurulmadığında</em>, ziyaret artışı satışa dönüşmez. Hızlı açılan sayfalar, açık çağrı alanları, sade menüler ve güçlü içerik blokları daha yüksek etki üretir. <u>Yerel sorgu akışı</u> ile ticari hedef aynı çizgide buluştuğunda sonuç belirginleşir.</p><table class=\"border-collapse w-full\" style=\"min-width: 50px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Odak Alanı</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Beklenen Katkı</p></th></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Mobil uyum</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Daha uzun oturum süresi</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Yerel içerik kurgusu</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Darıca aramalarında daha güçlü eşleşme</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Hız optimizasyonu</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Daha düşük çıkış oranı</p></td></tr></tbody></table><h2>Darıca Web Site Tasarımı</h2><p>Web site tasarımı, sayfanın nasıl göründüğünden önce nasıl çalıştığıyla değerlendirilir. Ziyaretçi ana ekranda yönünü bulamıyorsa, güçlü renk paleti tek başına anlam taşımaz. Darıca içinde hizmet veren işletmeler için hazırlanan tasarımlarda, sektörün dili, hedef kitlenin beklentisi ve teklif sürecinin akışı birlikte düşünülmelidir. <strong>Her ekran bir karar noktasıdır</strong>. Görsel alanların metni boğmadığı, butonların açık seçildiği, form adımlarının kısa tutulduğu tasarımlar daha yüksek verim sağlar. Böylece site, pasif bir vitrin olmaktan çıkar.</p><h2>Darıca Web Tasarım Şirketi</h2><p>Bir web tasarım şirketi seçilirken ilk bakılan unsur çoğu zaman görsel örnekler olur. Oysa daha belirleyici olan, sürecin nasıl yönetildiğidir. Darıca merkezli bir firma için çalışan ekip; analiz, içerik yönü, teknik mimari, yayın hazırlığı ve ölçüm kurulumunu birbirinden koparmadan yürütmelidir. <em>Takvim disiplini olmayan projeler</em> çoğu kez maliyet baskısı üretir. Bu nedenle teklif kapsamı, revize çerçevesi, teslim aşamaları ve teknik destek süresi açık biçimde tanımlanmalıdır. Net süreç, doğru sonucun ön şartıdır.</p><ol><li><p>İlk aşamada ihtiyaç ve hedef netleştirilir.</p></li><li><p>İkinci aşamada sayfa yapısı ve içerik yönü belirlenir.</p></li><li><p>Üçüncü aşamada tasarım, yazılım ve test süreci tamamlanır.</p></li><li><p>Yayın sonrası ölçüm araçları devreye alınır.</p></li></ol><h2>Darıca Profesyonel Web Tasarım</h2><p>Profesyonel düzeyde hazırlanan bir site, ziyaretçiye güven verirken yönetici tarafında da kolaylık sunar. Yönetim paneli anlaşılır değilse, en iyi görünen arayüz bile zaman içinde iş yükü üretir. Darıca için hazırlanan sayfalarda profesyonellik, estetik kararlarla teknik doğruluk arasında kurulan dengede ortaya çıkar. <strong>İyi tasarım, iyi işleyen sistemdir</strong>. Görsellerin sıkıştırılması, kod yapısının sade tutulması, form güvenliğinin korunması ve ölçüm etiketlerinin doğru yerleştirilmesi, aynı kalite çizgisinin parçalarıdır.</p><h2>Darıca Web Tasarım Şirketleri</h2><p>İlçe odaklı aramalarda karşılaşılan şirketlerin çoğu benzer vaatler sunar. Ayrımı yaratan nokta, planlama kalitesidir. Darıca için çalışan web tasarım şirketleri, yalnızca anahtar kelime yerleştiren değil, sorgu niyetini sayfa akışına dönüştüren yapı kurmalıdır. <em>Salt vitrin yaklaşımı</em> kısa sürede etkisini kaybeder. Teknik bakım, içerik güncelleme kolaylığı, yerel SEO uyumu ve raporlama disiplini değerlendirme sırasında öne alınmalıdır. Karar veren işletme, yalnızca bugün için değil, sonraki güncellemeler için de sağlam bir zemin arar.</p><h2>Darıca İnternet Sitesi Tasarımı</h2><p>İnternet sitesi tasarımı kavramı daha geniş bir çerçeve sunar. Burada yalnızca ana sayfa değil, tüm gezinme yapısı ele alınır. Hizmet sayfaları, fiyat katmanları, iletişim alanı ve teklif akışı arasında kopukluk oluşmamalıdır. Darıca için kurgulanan projelerde ziyaretçinin hangi sorgudan geldiği, hangi bilgiyi önce görmek istediği ve hangi noktada iletişime geçmeye hazır olduğu dikkatle değerlendirilir. <strong>Kusursuz akış, dikkatli sıralama ister</strong>. Menülerden form alanlarına kadar her bölüm bu mantıkla konumlandırılmalıdır.</p><ul><li><p>Hizmet sayfalarında açık fayda cümleleri yer almalıdır.</p></li><li><p>İletişim alanında gereksiz form yükü bulunmamalıdır.</p></li><li><p>Teklif butonları görünür fakat baskıcı olmayan yerde konumlanmalıdır.</p></li></ul><h2>Darıca Web Tasarım Firması</h2><p>Bir web tasarım firması, teslim ettiği site kadar kurduğu iletişim düzeniyle de değerlendirilir. Yanıt süresi, revize yönetimi, teknik dilin açıklığı ve süreç şeffaflığı işin kalitesini doğrudan etkiler. Darıca içinde rekabet eden markalar için hazırlanan projelerde, her ekranın ticari amacı net olmalıdır. <em>Belirsiz vaatler yerine</em> ölçülebilir hedefler sunan firmalar daha güvenilir görünür. Başvuru formu dönüşüm oranı, sayfa açılış hızı, kullanıcı akışı ve içerik tıklama verisi gibi ölçütler tasarım kararlarına yön vermelidir.</p><h2>Darıca Web Sitesi Tasarımı</h2><p>Web sitesi tasarımında içerik ile tasarım aynı anda düşünülmediğinde, ya boş bir görsel yapı ortaya çıkar ya da yoğun metinli zayıf bir ekran oluşur. Darıca merkezli işletmeler için hazırlanan sayfalarda bu iki alan dengeli ilerlemelidir. <strong>Okunabilirlik ticari güç üretir</strong>. Satır uzunluğu, başlık yoğunluğu, görsel oranı ve buton yerleşimi birbirini desteklediğinde kullanıcı daha rahat karar verir. Bu rahatlık, özellikle mobil cihazlarda daha belirgin hale gelir. Akıcı ilerleyen ekranlar, daha çok temas ve daha düşük çıkış oranı sağlar.</p><h2>Darıca Web Tasarım Firmaları</h2><p>Birden fazla firma arasında seçim yapılırken yalnızca fiyat karşılaştırması yapmak yanıltıcı olabilir. Aynı bütçe düzeyinde sunulan iki teklif arasında ciddi kalite farkı doğabilir. Darıca web tasarım firmaları değerlendirilirken; altyapı tercihi, teslim takvimi, güvenlik önlemleri, SEO uyumu ve içerik desteği birlikte incelenmelidir. <em>Ucuz görünen teklif</em> sonradan ek maliyet doğurabilir. Bu nedenle sözleşme kapsamı, destek süresi ve teknik sorumluluk sınırları açık yazılmalıdır. Sağlam proje, ilk gün değil; yayın sonrası süreçte kendini gösterir.</p><table class=\"border-collapse w-full\" style=\"min-width: 50px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Karşılaştırma Başlığı</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>İncelenecek Unsur</p></th></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Teklif kapsamı</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Hangi modüller ve sayfalar dahil</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Teknik yapı</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Hız, güvenlik ve panel esnekliği</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Destek süreci</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Yayın sonrası müdahale ve bakım yaklaşımı</p></td></tr></tbody></table><h2>Darıca Web Sayfası Tasarımı</h2><p>Her sayfa aynı işlevi taşımaz. Ana sayfa marka algısını kurarken, hizmet sayfası ikna sürecini derinleştirir. İletişim alanı ise kararın uygulamaya döküldüğü noktadır. Darıca için hazırlanan web sayfası tasarımlarında bu farklar gözetilmeden yapılan kurgu, sayfalar arası dağınıklık oluşturur. <strong>Her ekranın görevi açık olmalıdır</strong>. İyi yapılandırılmış sayfalar, gereksiz tekrar içermez; kullanıcıyı doğrudan hedeflenen adıma taşır. Böylece hem okunabilirlik artar hem de arama motorlarının sayfa amacıyla ilgili algısı netleşir.</p><h2>Darıca Web Tasarım Ücretleri</h2><p>Ücret konusu, en çok merak edilen başlıklardan biridir. Ancak gerçek maliyet, yalnızca sayfa sayısına göre hesaplanmaz. Tasarım düzeyi, özel yazılım ihtiyacı, yönetim paneli yapısı, içerik üretimi, entegrasyonlar ve bakım gereksinimi fiyatı belirler. Darıca içinde faaliyet gösteren işletmeler için doğru yaklaşım, hazır paket aramak değil, ihtiyaç tablosu çıkarmaktır. <em>Eksik analiz yapılan bütçeler</em> kısa sürede revize baskısı doğurur. Net ücret politikası; kapsam, teslim süresi ve destek sınırı şeffaf biçimde tanımlandığında anlam kazanır.</p><h2>Darıca Web Tasarım Ajansları</h2><p>Ajans modeli, tasarım ile pazarlama hedeflerini aynı masada buluşturduğu için önem taşır. Bir ajans yalnızca ekran üretmez; marka dili, içerik düzeni, reklam uyumu ve dönüşüm akışını da değerlendirir. Darıca web tasarım ajansları arasında seçim yapılırken, sektör deneyimi kadar proje yönetim düzenine de bakılmalıdır. <strong>Ajans değeri, koordinasyon gücünde ortaya çıkar</strong>. İçerik ekibi, geliştirici ve tasarımcı ayrı yönlere çekiyorsa, ortaya parçalı bir yapı çıkar. Tek çizgide ilerleyen ekipler daha sağlam sonuç üretir.</p><h2>Darıca Hosting ve Domain</h2><p>Alan adı ve hosting seçimi, çoğu zaman tasarım kadar önemsenmez; oysa doğrudan performans etkisi yaratır. Doğru alan adı, akılda kalıcılığı destekler. Uygun sunucu altyapısı ise açılış hızını, güvenlik seviyesini ve erişilebilirliği belirler. Darıca merkezli işletmeler için tercih edilen hosting yapısında yedekleme planı, SSL yönetimi, panel erişimi ve kaynak dağılımı dikkatle incelenmelidir. <em>Zayıf sunucu tercihleri</em> iyi tasarlanmış sitenin etkisini azaltır. <u>Sağlam teknik temel</u>, görünürlüğün ve kullanıcı güveninin sessiz taşıyıcısıdır.</p><h3>Darıca Kurumsal E-Posta</h3><p>Kurumsal e-posta kullanımı, marka ciddiyetini doğrudan etkiler. Uzantısı alan adıyla uyumlu adresler, teklif süreçlerinde daha güvenilir algı oluşturur. Ayrıca departman bazlı ayrım yapmayı kolaylaştırır. Satış, destek, bilgi ve teklif gibi kutuların düzenli kurgulanması operasyonel akışı temizler. <strong>Kurumsal kimlik ayrıntıda güçlenir</strong>. Güvenlik tarafında güçlü parola politikası, iki adımlı doğrulama ve yedek erişim planı öne çıkar. Alan adı, hosting ve e-posta altyapısı birlikte düşünülmediğinde iletişim tarafında kırılgan yapı oluşur.</p>",
+    "seo": {
+      "title": "Darıca Web Tasarım ve Kurumsal Site ve SEO Çözümleri - 2026",
+      "description": "Darıca Web Tasarım ajansı; kurumsal site, web yazılım, SEO, hosting ve performans odaklı dijital çözümlerle markalara güçlü görünürlük sağlar.",
+      "keywords": []
+    },
+    "cta": {
+      "title": "Web Sitenizi Hayata Geçirelim!",
+      "description": "Ücretsiz danışmanlık için şimdi iletişime geçin.",
+      "primaryButtonText": "Ücretsiz Teklif Al!"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Hakkımızda",
+      "subtitle": "Marka hedeflerini dijital zeminde görünür kılan disiplinli bir üretim merkezi olarak konumlanır."
+    },
+    "content": {
+      "description": "Darıca Web Tasarım, ticari hedefleri dijital zemine taşıyan planlı bir üretim merkezidir. Her proje, estetik görünümden önce işlev, hız ve görünürlük açısından değerlendirilir. Marka diliyle teknik kurgu aynı masa üzerinde şekillenir. Kurumsal siteler, hizmet sayfaları, teklif akışları, özel yazılım ihtiyaçları ve SEO odaklı içerik yapıları, ölçülebilir sonuç hedefiyle ele alınır. Süreçlerde belirsizlik yerine net takvim, açık kapsam ve kontrol edilebilir teslim modeli esas alınır. Böylece işletmeler, yalnızca yayına çıkan bir siteye değil, büyümeyi destekleyen sağlam bir dijital altyapıya sahip olur.",
+      "mission": "İşletmelere ölçülebilir sonuç üreten net dijital altyapılar kazandırmak temel hedeftir.",
+      "vision": "Yerel pazarda referans belirleyen güçlü dijital standartlar oluşturmak sürdürülebilir vizyondur.",
+      "values": [
+        {
+          "title": "Netlik",
+          "description": "Her proje maddi, teknik ve içerik sınırlarıyla tanımlanır.",
+          "icon": "lightbulb"
+        },
+        {
+          "title": "Titizlik",
+          "description": "Kod, içerik ve teslim kontrolü çok katmanlı denetlenir.",
+          "icon": "lightbulb"
+        },
+        {
+          "title": "Sorumluluk",
+          "description": "Belirlenen takvim, taahhüt edilen çıktı düzeyiyle daima korunur.",
+          "icon": "lightbulb"
+        },
+        {
+          "title": "Gelişim",
+          "description": "Veri odaklı iyileştirme anlayışı, her projeyi ileri taşır.",
+          "icon": "lightbulb"
+        }
+      ],
+      "valuesSubtitle": "Karar kalitesi, teknik doğruluk, zaman disiplini ve açık iletişim; üretim kültürünün ana eksenlerini oluşturur."
+    },
+    "seo": {
+      "title": "Hakkımızda",
+      "description": "Hakkımızda; stratejik tasarım, güçlü yazılım altyapısı ve ölçülebilir SEO planlarıyla markalara güven veren dijital üretim standardı sunar.",
+      "keywords": []
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "Gizlilik Politikası",
+      "subtitle": "Kişisel veri işleme süreçleri, açık amaç ve güvenlik çerçevesiyle tanımlanır."
+    },
+    "content": "<p>Darıca Web Tasarım tarafından sunulan tüm dijital hizmetlerde, ziyaretçi ve müşteri verilerinin korunması temel bir yükümlülük olarak kabul edilir. Bu politika; internet sitesi üzerinden paylaşılan ad, soyad, telefon numarası, e-posta adresi, firma bilgisi, IP kaydı, form içerikleri ve teknik kullanım verilerinin hangi çerçevede işlendiğini açıklar.</p><p>İnternet sitesi üzerinde yer alan iletişim, teklif, destek veya bilgi talep formları aracılığıyla iletilen veriler; yalnızca ilgili başvurunun değerlendirilmesi, geri dönüş sağlanması, teklif hazırlanması, teknik destek verilmesi, hizmet süreçlerinin yürütülmesi ve kayıt düzeninin korunması amacıyla kullanılır. Zorunlu olmayan kişisel veriler talep edilmez. Paylaşılan bilgiler, açık hukuki gerekçe bulunmadıkça üçüncü kişilere ticari amaçla aktarılmaz.</p><p>Site kullanımı sırasında teknik kayıtlar otomatik olarak oluşabilir. Tarayıcı türü, cihaz bilgisi, yönlendiren sayfa, ziyaret saati, oturum süresi ve IP verisi; güvenlik takibi, sistem sağlığı, hata tespiti ve performans analizi amacıyla sınırlı çerçevede değerlendirilebilir. Bu veriler kimlik çıkarmaya yönelik değil, teknik denetim amacıyla işlenir.</p><p>Darıca Web Tasarım, veri güvenliği için güncel yazılım bileşenleri, erişim kontrolü, parola politikaları, SSL koruması, yedekleme düzeni ve sunucu taraflı güvenlik önlemleri uygular. Buna rağmen internet altyapısının doğası gereği mutlak sıfır risk garantisi verilemez. Bu nedenle yönetimsel ve teknik tedbirler düzenli biçimde gözden geçirilir.</p><p>Kişisel veriler; yasal yükümlülük, sözleşmesel ilişki, açık rıza, meşru menfaat veya hizmetin kurulması için gerekli hukuki sebepler kapsamında işlenir. İlgili kişi; verisine erişim, düzeltme, silme, işleme sınırı talep etme ve uygun durumlarda itiraz hakkına sahiptir. Bu talepler, doğrulama sürecinin ardından makul süre içinde değerlendirilir.</p><p>İnternet sitesinde üçüncü taraf bağlantılar yer alabilir. Bu alanların veri uygulamalarından Darıca Web Tasarım doğrudan sorumlu değildir. Kullanıcıların, yönlendirildikleri dış sitelerin gizlilik metinlerini ayrıca incelemesi gerekir.</p><p>Politika metni, mevzuat değişikliği, hizmet kapsamı güncellemesi veya teknik ihtiyaç nedeniyle revize edilebilir. Güncel metin, yayımlandığı andan itibaren yürürlüğe girer.</p>",
+    "seo": {
+      "title": "Gizlilik Politikası",
+      "description": "Gizlilik politikası; kişisel veri işleme amaçları, güvenlik tedbirleri ve kullanıcı haklarını açık, resmî ve net biçimde tanımlar.\n",
+      "keywords": []
+    }
+  },
+  "cookies": {
+    "hero": {
+      "title": "Çerez Politikası",
+      "subtitle": "Çerez kullanımı, teknik gereklilik ve kullanıcı tercihleri dengesinde açıklanır."
+    },
+    "content": "<p>Bu politika, Darıca Web Tasarım internet sitesinde kullanılan çerezlerin niteliğini, kullanım gerekçesini ve ziyaretçinin tercih haklarını açıklamak amacıyla hazırlanmıştır. Çerezler, ziyaret edilen sayfanın tarayıcı üzerinde sınırlı veri tutmasını sağlayan küçük metin kayıtlarıdır. Bu kayıtlar, site deneyiminin tutarlı ilerlemesine yardımcı olur.</p><p>Kullanılan çerezler temel olarak dört grupta değerlendirilir. Zorunlu çerezler, sayfanın çalışması için gereklidir. Performans çerezleri, hangi alanların daha çok görüntülendiğini ve hangi sayfalarda teknik sorun oluştuğunu anlamaya yardımcı olur. İşlevsel çerezler, tercih edilen dil veya oturum benzeri seçimlerin korunmasını destekler. Analitik veya ölçüm temelli çerezler ise ziyaret davranışını toplu düzeyde incelemek amacıyla kullanılabilir.</p><p>Çerezler doğrudan kimlik çıkarmak amacıyla kullanılmaz. Amaç; site performansını artırmak, hata kaynaklarını görmek, kullanıcı deneyimini iyileştirmek ve içerik akışını daha sağlıklı yapılandırmaktır. Bazı çerezler oturum sona erdiğinde silinir. Bazıları belirli süre boyunca cihazda kalabilir.</p><p>Ziyaretçi, tarayıcı ayarları üzerinden çerezleri reddedebilir, kısmen sınırlandırabilir veya mevcut kayıtları silebilir. Ancak bazı çerezlerin devre dışı bırakılması halinde sitenin belirli bölümleri beklenen biçimde çalışmayabilir. Özellikle form güvenliği, oturum kararlılığı ve tercih hatırlama gibi alanlarda işlev kaybı görülebilir.</p><p>Üçüncü taraf analiz araçları veya hizmet bileşenleri kullanıldığında, ilgili sağlayıcıların kendi teknik çerezleri de devreye girebilir. Bu tür uygulamalar, yalnızca hizmet kalitesini ve sistem denetimini destekleyen çerçevede değerlendirilir. Kullanıcıların bu üçüncü tarafların veri politikalarını ayrıca incelemesi tavsiye edilir.</p><p>Darıca Web Tasarım, çerez kullanımını keyfî değil; teknik gereklilik, performans takibi ve kullanım kolaylığı amacıyla sınırlar. Politika metni, hizmet yapısında veya yasal çerçevede değişiklik olması halinde güncellenebilir.</p>",
+    "seo": {
+      "title": "Çerez Politikası",
+      "description": "Çerez politikası; kullanılan çerez türlerini, teknik amaçları ve ziyaretçilerin tarayıcı tercih haklarını açık biçimde açıklar.\n",
+      "keywords": []
+    }
+  },
+  "sitemap": {
+    "hero": {
+      "title": "Site Haritası",
+      "subtitle": "Tüm sayfalara düzenli erişim sağlayan açık site yapısı sunulur."
+    },
+    "seo": {
+      "title": "Site Haritası",
+      "description": "Site haritası; ana sayfalar, hizmet alanları ve kurumsal bölümlere düzenli erişim sağlayan açık gezinme yapısını sunar.\n",
+      "keywords": []
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "İletişim",
+      "subtitle": "Doğru kanal üzerinden hızlı dönüş sağlayan net iletişim adımları yer alır."
+    },
+    "info": {
+      "description": "Resmî kanallar ve erişim noktaları."
+    },
+    "form": {
+      "description": "Talebinizi net biçimde iletin."
+    },
+    "maps": {
+      "iframe": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.5945795708403!2d29.397886476715183!3d40.770940871384816!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cadfe15544623d%3A0x11732755acbf7564!2zQWxpeWUgMiBPdG9iw7xzIER1cmHEn8SxLCBGZXZ6aSDDh2FrbWFrLCBBbGl5ZSBTay4gTm86MTQsIDQxNzAwIERhcsSxY2EvS29jYWVsaQ!5e0!3m2!1str!2str!4v1772968026408!5m2!1str!2str\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>"
+    },
+    "seo": {
+      "title": "İletişim",
+      "description": "İletişim sayfası üzerinden teklif, destek ve proje taleplerinizi doğru kanallardan hızlı ve düzenli biçimde iletebilirsiniz.\n",
+      "keywords": []
+    }
+  },
+  "footer": {
+    "title": "Darıca Web Tasarım",
+    "description": "Darıca Web Tasarım, kurumsal kimliği güçlü markalar için arayüz tasarımı, yazılım geliştirme, SEO planlaması ve teknik altyapı yönetimini tek çatı altında konumlandıran, ölçülebilir sonuç odaklı, bölgesel pazara hakim dijital üretim merkezidir."
+  }
+}

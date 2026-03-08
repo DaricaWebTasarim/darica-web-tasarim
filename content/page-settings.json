@@ -1,0 +1,59 @@
+{
+  "hizmetlerimiz": {
+    "title": "Hizmetlerimiz",
+    "description": "Tasarım, yazılım ve görünürlük odaklı çözümler tek merkezde sunulur.",
+    "seo": {
+      "title": "Hizmetlerimiz",
+      "description": "Hizmetlerimiz; kurumsal site, özel yazılım, SEO, hosting ve teknik destek başlıklarında planlı dijital çözümler sunar.\n",
+      "keywords": []
+    }
+  },
+  "fiyatlarimiz": {
+    "seo": {
+      "title": "Web Tasarım Fiyatları - 2026",
+      "description": "Web Tasarım fiyatları; proje kapsamı, sayfa yapısı, yazılım ihtiyacı ve entegrasyon düzeyine göre açık ve dengeli biçimde şekillenir.\n",
+      "keywords": []
+    },
+    "title": "Web Tasarım Fiyatlarımız",
+    "subtitle": "Fiyat yapısı, kapsam ve teknik ihtiyaç düzeyine göre şekillenir.",
+    "comparison": {
+      "title": "Özellik Karşılaştırması",
+      "description": "Özelliklerini detaylı olarak karşılaştırın ve size en uygun olanı seçin."
+    }
+  },
+  "hizmet-bolgeleri": {
+    "title": "Hizmet Bölgelerimiz",
+    "subtitle": "Darıca mahallelerine özel planlanan yerel dijital çözümler bu alanda sunulur.",
+    "seo": {
+      "title": "Hizmet Bölgelerimiz",
+      "description": "Hizmet Bölgelerimiz sayfası; tüm mahallelere özel planlanan web tasarım, yazılım, SEO ve dijital altyapı çözümlerine hızlı erişim sunar.",
+      "keywords": []
+    }
+  },
+  "teklif-al": {
+    "title": "Teklif Al",
+    "description": "Projenize uygun kapsam ve bütçe çerçevesi için talep oluşturun.",
+    "seo": {
+      "title": "Web Tasarım Fiyat Teklifi Al",
+      "description": "Teklif sayfası; proje kapsamı, hedef yapı ve teknik ihtiyaçlara göre hızlı, net ve değerlendirilebilir başvuru imkânı sunar.\n",
+      "keywords": []
+    }
+  },
+  "fiyat-hesapla": {
+    "title": "Fiyat Hesaplama",
+    "description": "Proje ihtiyaçlarına göre hızlı ön maliyet değerlendirmesi oluşturulur.",
+    "seo": {
+      "title": "Web Tasarım Fiyat Hesaplama",
+      "description": "Web Tasarım fiyat hesaplama alanı; istenen modül, sayfa sayısı ve teknik beklentiye göre ön değerlendirme oluşturmayı kolaylaştırır.\n",
+      "keywords": []
+    }
+  },
+  "gizlilik-politikasi": {
+    "title": "Gizlilik Politikası",
+    "subtitle": "Toplanan veriyi, saklama süresini ve paylaşım sınırlarını açık yazar; haklarınızı net biçimde belirtiriz."
+  },
+  "cerez-politikasi": {
+    "title": "Çerez Politikası",
+    "subtitle": "Çerez türlerini, amaçlarını ve tercih yönetimini anlaşılır anlatır; ölçüm araçlarını şeffaf şekilde listeleriz."
+  }
+}

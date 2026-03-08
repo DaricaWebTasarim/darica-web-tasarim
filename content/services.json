@@ -1,0 +1,176 @@
+[
+  {
+    "id": "web-tasarim",
+    "name": "Web Tasarım",
+    "slug": "web-tasarim",
+    "description": "Darıca'da kurumsal web tasarım hizmetleri. Modern, responsive ve kullanıcı odaklı web siteleri profesyonel standartlarda tasarlanır.",
+    "icon": "Layout",
+    "featured": true,
+    "content": "<p>Darıca'da işletmeniz için profesyonel web tasarım çözümleri sunulur. Modern teknolojiler kullanılır. Kullanıcı deneyimi önceliklendirilir. <strong>Responsive tasarım</strong>, tüm cihazlarda kusursuz görünüm sağlar. Marka kimliğiniz dijital ortamda güçlü şekilde temsil edilir.</p>\n\n<h2>Kurumsal Web Tasarım Özellikleri</h2>\n\n<p>Her proje, işletmenizin ihtiyaçlarına özel planlanır. Renk paleti, marka kimliğinizle uyumlu seçilir. Tipografi, okunabilirlik standartlarına göre belirlenir. Görsel hiyerarşi, kullanıcı akışını yönlendirir. <em>Kullanıcı arayüzü</em>, sezgisel navigasyon sunar. Sayfa yükleme hızı optimize edilir.</p>\n\n<p>Darıca'daki işletmeler için hazırlanan web siteleri, <u>arama motorlarında üst sıralarda</u> yer alacak şekilde kodlanır. Semantik HTML yapısı kullanılır. Meta etiketleri doğru şekilde eklenir. Alt metinler tanımlayıcı olur. Schema markup entegre edilir. Mobil uyumluluk garantilenir.</p>\n\n<h3>Tasarım Süreci</h3>\n\n<p>İlk aşamada, işletmenizin hedefleri analiz edilir. Hedef kitle belirlenir. Rakip siteleri incelenir. Wireframe çizimleri hazırlanır. Tasarım konsepti oluşturulur. Onayınız alındıktan sonra kodlama başlatılır. Test süreçleri titizlikle yürütülür. Yayına alma öncesi son kontroller yapılır.</p>\n\n<p>Teslim edilen web sitesi, <strong>yönetim paneli</strong> ile birlikte gelir. İçerik güncellemeleri kolayca yapılır. Görsel eklemeleri gerçekleştirilir. Sayfa düzenlemeleri uygulanır. Teknik destek sürekli sağlanır. Güvenlik güncellemeleri düzenli yapılır.</p>",
+    "features": [
+      "Responsive tasarım - Tüm cihazlarda uyumlu görünüm",
+      "SEO uyumlu kodlama - Arama motorlarında üst sıralarda yer alma",
+      "Hızlı yükleme süreleri - Optimize edilmiş performans",
+      "Kullanıcı dostu arayüz - Kolay navigasyon",
+      "Marka kimliği entegrasyonu - Kurumsal görünüm",
+      "Yönetim paneli - Kolay içerik yönetimi",
+      "Güvenlik sertifikası - SSL entegrasyonu",
+      "Teknik destek - Sürekli yardım hizmeti"
+    ],
+    "seo": {
+      "title": "Web Tasarım Hizmetleri",
+      "description": "Darıca'da profesyonel web tasarım hizmetleri. Modern, responsive ve SEO uyumlu web siteleri kurumsal standartlarda tasarlanır. Kullanıcı deneyimi odaklı çözümler.",
+      "keywords": [
+        "web tasarım darıca",
+        "kurumsal web tasarım",
+        "responsive web tasarım",
+        "seo uyumlu web tasarım"
+      ]
+    }
+  },
+  {
+    "id": "web-yazilim",
+    "name": "Web Yazılım",
+    "slug": "web-yazilim",
+    "description": "Darıca'da özel web yazılım geliştirme hizmetleri. İşletmenize özel yazılım çözümleri, API entegrasyonları ve dinamik web uygulamaları geliştirilir.",
+    "icon": "code",
+    "featured": true,
+    "content": "<p>Darıca'daki işletmeler için özel yazılım çözümleri geliştirilir. İş süreçleriniz otomasyona kavuşturulur. Veri yönetimi kolaylaştırılır. <strong>Özel yazılım</strong>, işletmenizin benzersiz ihtiyaçlarına tam uyum sağlar. Ölçeklenebilir altyapı kurulur.</p>\n\n<h2>Web Yazılım Geliştirme Alanları</h2>\n\n<p>E-ticaret platformları, envanter yönetim sistemleriyle entegre edilir. Müşteri ilişkileri yönetimi (CRM) yazılımları geliştirilir. Randevu sistemleri, otomatik bildirimlerle desteklenir. <em>Üyelik portalları</em>, güvenli giriş mekanizmalarıyla korunur. Ödeme sistemleri, güvenli altyapılarla kurulur.</p>\n\n<p>Darıca'da faaliyet gösteren firmalar için hazırlanan yazılımlar, <u>modern teknolojilerle</u> geliştirilir. React, Next.js, Node.js gibi güncel framework'ler kullanılır. Veri tabanı tasarımı, performans odaklı yapılır. API entegrasyonları, harici sistemlerle sorunsuz iletişim sağlar. Güvenlik protokolleri, en üst seviyede uygulanır.</p>\n\n<h3>Yazılım Geliştirme Süreci</h3>\n\n<p>Proje başlangıcında, ihtiyaç analizi yapılır. Teknik dokümantasyon hazırlanır. Veritabanı şeması tasarlanır. Backend ve frontend geliştirme paralel yürütülür. Test süreçleri her aşamada uygulanır. Kullanıcı kabul testleri gerçekleştirilir. Deployment işlemleri titizlikle yapılır.</p>\n\n<p>Teslim edilen yazılım, <strong>dokümantasyon</strong> ile birlikte gelir. Kullanım kılavuzları hazırlanır. Eğitim desteği verilir. Bakım ve güncelleme hizmetleri sürekli sağlanır. Performans izleme araçları kurulur. Hata giderme süreçleri hızlı işletilir.</p>",
+    "features": [
+      "Özel yazılım geliştirme - İhtiyaçlarınıza özel çözümler",
+      "API entegrasyonu - Harici sistemlerle bağlantı",
+      "Veri tabanı tasarımı - Güvenli ve hızlı veri yönetimi",
+      "E-ticaret sistemleri - Online satış platformları",
+      "CRM yazılımları - Müşteri ilişkileri yönetimi",
+      "Randevu sistemleri - Otomatik rezervasyon",
+      "Ödeme entegrasyonu - Güvenli ödeme altyapısı",
+      "Teknik destek - Sürekli bakım ve güncelleme"
+    ],
+    "seo": {
+      "title": "Web Yazılım Hizmetleri",
+      "description": "Darıca'da özel web yazılım geliştirme hizmetleri. E-ticaret, CRM, randevu sistemleri ve API entegrasyonları profesyonel standartlarda geliştirilir.",
+      "keywords": [
+        "web yazılım darıca",
+        "özel yazılım geliştirme",
+        "e-ticaret yazılımı",
+        "crm yazılımı"
+      ]
+    }
+  },
+  {
+    "id": "seo",
+    "name": "SEO",
+    "slug": "seo",
+    "description": "Darıca'da arama motoru optimizasyonu hizmetleri. Google'da üst sıralarda yer almanız için teknik SEO, içerik optimizasyonu ve yerel SEO çalışmaları yapılır.",
+    "icon": "search",
+    "featured": true,
+    "content": "<p>Darıca'daki işletmeniz için arama motoru optimizasyonu yapılır. Google'da görünürlüğünüz artırılır. Organik trafik çoğaltılır. <strong>Yerel SEO</strong>, bölgesel aramalarında üst sıralarda yer almanızı sağlar. Rakiplerinizin önüne geçersiniz.</p>\n\n<h2>SEO Çalışma Alanları</h2>\n\n<p>Teknik SEO, web sitenizin altyapısını optimize eder. Sayfa hızı artırılır. Mobil uyumluluk sağlanır. XML sitemap oluşturulur. <em>Robots.txt</em> dosyası düzenlenir. Canonical etiketler eklenir. Schema markup entegre edilir. Core Web Vitals değerleri iyileştirilir.</p>\n\n<p>İçerik SEO, <u>anahtar kelime araştırması</u> ile başlar. Hedef kelimeler belirlenir. Sayfa başlıkları optimize edilir. Meta açıklamaları yazılır. İçerik yapısı düzenlenir. Başlık etiketleri doğru kullanılır. İç linkleme stratejisi uygulanır. Görsel alt metinleri eklenir.</p>\n\n<h3>Yerel SEO Stratejileri</h3>\n\n<p>Darıca odaklı arama terimleri için optimizasyon yapılır. Google İşletme Profili oluşturulur. Yerel dizinlere kayıt yapılır. Konum bazlı içerikler hazırlanır. Müşteri yorumları yönetilir. Yerel backlink stratejisi uygulanır. Harita optimizasyonu gerçekleştirilir.</p>\n\n<p>SEO çalışmaları, <strong>düzenli raporlama</strong> ile takip edilir. Anahtar kelime sıralamaları izlenir. Trafik analizi yapılır. Dönüşüm oranları ölçülür. Rakip analizi sürdürülür. Strateji güncellemeleri uygulanır. Performans iyileştirmeleri devam eder.</p>",
+    "features": [
+      "Teknik SEO - Altyapı optimizasyonu",
+      "İçerik SEO - Anahtar kelime optimizasyonu",
+      "Yerel SEO - Bölgesel aramalarında üst sıralarda yer alma",
+      "Google İşletme Profili - Yerel görünürlük artırma",
+      "Backlink stratejisi - Otorite kazanma",
+      "Sayfa hızı optimizasyonu - Performans iyileştirme",
+      "Mobil SEO - Mobil aramalarında öncelik",
+      "SEO raporlama - Düzenli performans takibi"
+    ],
+    "seo": {
+      "title": "SEO Hizmetleri",
+      "description": "Darıca'da profesyonel SEO hizmetleri. Google'da üst sıralarda yer almanız için teknik SEO, içerik optimizasyonu ve yerel SEO çalışmaları yapılır.",
+      "keywords": [
+        "seo darıca",
+        "arama motoru optimizasyonu",
+        "yerel seo",
+        "google seo"
+      ]
+    }
+  },
+  {
+    "id": "geo",
+    "name": "GEO",
+    "slug": "geo",
+    "description": "Darıca'da coğrafi hedefleme ve yerel pazarlama hizmetleri. Google Haritalar optimizasyonu, konum bazlı reklamlar ve bölgesel görünürlük artırma çalışmaları yapılır.",
+    "icon": "map-pin",
+    "featured": false,
+    "content": "<p>Darıca'daki işletmeniz için coğrafi hedefleme stratejileri uygulanır. Yerel müşterilere ulaşım maksimize edilir. Konum bazlı aramalar optimize edilir. <strong>Google Haritalar</strong>, işletmenizin keşfedilmesini kolaylaştırır. Bölgesel rekabet avantajı kazanırsınız.</p>\\n\\n<h2>GEO Optimizasyon Hizmetleri</h2>\\n\\n<p>Google İşletme Profili, eksiksiz doldurulur. İşletme bilgileri güncel tutulur. Fotoğraflar profesyonel şekilde eklenir. <em>Çalışma saatleri</em>, doğru belirtilir. Hizmet alanları tanımlanır. Kategori seçimleri optimize edilir. Müşteri soruları yanıtlanır.</p>\\n\\n<p>Konum bazlı içerikler, <u>mahalle ve bölge adlarıyla</u> zenginleştirilir. Yerel anahtar kelimeler kullanılır. Adres bilgileri her sayfada yer alır. Harita entegrasyonu yapılır. Yol tarifi kolaylaştırılır. Telefon numarası tıklanabilir hale getirilir.</p>\\n\\n<h3>Yerel Pazarlama Stratejileri</h3>\\n\\n<p>Darıca'da yakınımda aramaları için optimizasyon yapılır. Mobil aramalar önceliklendirilir. Sesli arama uyumluluğu sağlanır. Yerel backlink çalışmaları yürütülür. Bölgesel dizinlere kayıt yapılır. Yerel etkinliklere katılım desteklenir.</p>\\n\\n<p>Müşteri yorumları, <strong>aktif yönetilir</strong>. Olumlu yorumlar teşvik edilir. Olumsuz yorumlara profesyonel yanıtlar verilir. Yorum sayısı artırılır. Yıldız puanı yükseltilir. Güvenilirlik algısı güçlendirilir. Yerel itibar inşa edilir.</p>",
+    "features": [
+      "Google İşletme Profili optimizasyonu - Yerel görünürlük",
+      "Harita optimizasyonu - Kolay bulunabilirlik",
+      "Yerel anahtar kelime çalışması - Bölgesel aramalar",
+      "Müşteri yorum yönetimi - İtibar yönetimi",
+      "Konum bazlı içerik - Mahalle odaklı optimizasyon",
+      "Yerel backlink stratejisi - Bölgesel otorite",
+      "Mobil optimizasyon - Yakınımda aramaları",
+      "Yerel raporlama - Bölgesel performans takibi"
+    ],
+    "seo": {
+      "title": "GEO Hizmetleri",
+      "description": "Darıca'da coğrafi hedefleme ve yerel pazarlama hizmetleri. Google Haritalar optimizasyonu, konum bazlı stratejiler ve bölgesel görünürlük artırma çalışmaları.",
+      "keywords": [
+        "geo darıca",
+        "yerel pazarlama",
+        "google haritalar optimizasyonu",
+        "konum bazlı pazarlama"
+      ]
+    }
+  },
+  {
+    "id": "e-ticaret",
+    "name": "E-Ticaret",
+    "slug": "e-ticaret",
+    "description": "Darıca'da e-ticaret sitesi kurulumu ve yönetimi hizmetleri. Online mağaza açma, ürün yönetimi, ödeme sistemleri ve kargo entegrasyonları profesyonel şekilde yapılır.",
+    "icon": "shopping-cart",
+    "featured": true,
+    "content": "<p>Darıca'daki işletmeniz için e-ticaret platformu kurulur. Online satış kanalınız açılır. Ürünleriniz dijital ortamda sergilenir. <strong>E-ticaret sitesi</strong>, 7/24 satış yapmanızı sağlar. Müşteri tabanınız genişler. Satış hacminiz artar.</p>\n\n<h2>E-Ticaret Platform Özellikleri</h2>\n\n<p>Ürün yönetim sistemi, kolay kullanımlı arayüzle gelir. Stok takibi otomatik yapılır. Kategori yönetimi esnek tutulur. <em>Ürün varyantları</em>, renk ve beden seçenekleriyle eklenir. Fiyat güncellemeleri toplu yapılır. İndirim kampanyaları planlanır. Ürün görselleri optimize edilir.</p>\n\n<p>Ödeme sistemleri, <u>güvenli altyapılarla</u> entegre edilir. Kredi kartı ödemeleri alınır. Havale/EFT seçeneği sunulur. Kapıda ödeme aktif edilir. 3D Secure güvenliği sağlanır. Taksit seçenekleri tanımlanır. Ödeme bildirimleri otomatik gönderilir.</p>\n\n<h3>Kargo ve Lojistik Entegrasyonları</h3>\n\n<p>Kargo firmalarıyla entegrasyon yapılır. Otomatik kargo kodu oluşturulur. Gönderi takibi müşterilerle paylaşılır. Kargo ücreti hesaplaması otomatik yapılır. Toplu kargo çıkışı kolaylaştırılır. İade süreçleri yönetilir. Kargo raporları alınır.</p>\n\n<p>E-ticaret siteniz, <strong>yönetim paneli</strong> ile kontrol edilir. Sipariş yönetimi yapılır. Müşteri bilgileri saklanır. Satış raporları görüntülenir. Stok uyarıları alınır. Kampanya performansı izlenir. SEO ayarları yapılır. Analiz araçları entegre edilir.</p>",
+    "features": [
+      "E-ticaret sitesi kurulumu - Profesyonel online mağaza",
+      "Ürün yönetim sistemi - Kolay ürün ekleme ve düzenleme",
+      "Güvenli ödeme sistemleri - Kredi kartı ve diğer ödeme yöntemleri",
+      "Kargo entegrasyonu - Otomatik kargo işlemleri",
+      "Stok yönetimi - Otomatik stok takibi",
+      "Mobil uyumlu tasarım - Tüm cihazlarda alışveriş",
+      "SEO optimizasyonu - Arama motorlarında görünürlük",
+      "Analiz ve raporlama - Satış performans takibi"
+    ],
+    "seo": {
+      "title": "E-Ticaret Hizmetleri",
+      "description": "Darıca'da e-ticaret sitesi kurulumu ve yönetimi. Online mağaza açma, ödeme sistemleri, kargo entegrasyonları ve ürün yönetimi profesyonel şekilde yapılır.",
+      "keywords": [
+        "e-ticaret darıca",
+        "online mağaza",
+        "e-ticaret sitesi",
+        "online satış"
+      ]
+    }
+  },
+  {
+    "id": "domain-hosting",
+    "name": "Domain ve Hosting",
+    "slug": "domain-hosting",
+    "description": "Darıca'da domain tescil ve hosting hizmetleri. Alan adı kayıt, web hosting, SSL sertifikası ve kurumsal e-posta çözümleri güvenilir altyapılarla sunulur.",
+    "icon": "server",
+    "featured": false,
+    "content": "<p>Darıca'daki işletmeniz için domain tescil işlemleri yapılır. Alan adınız güvence altına alınır. Web hosting hizmeti sunulur. <strong>Güvenilir altyapı</strong>, web sitenizin kesintisiz çalışmasını sağlar. Hızlı sunucular kullanılır. Teknik destek sürekli verilir.</p>\n\n<h2>Domain Tescil Hizmetleri</h2>\n\n<p>Alan adı araştırması yapılır. Uygun domain önerileri sunulur. .com.tr, .com, .net uzantıları tescil edilir. <em>Domain transferi</em>, sorunsuz gerçekleştirilir. DNS yönetimi sağlanır. Alt domain oluşturulur. Domain yenileme hatırlatmaları gönderilir.</p>\n\n<p>Hosting paketleri, <u>ihtiyaçlarınıza göre</u> seçilir. Paylaşımlı hosting, küçük siteler için uygundur. VPS hosting, orta ölçekli projeler için idealdir. Dedicated server, büyük projeler için kullanılır. Cloud hosting, ölçeklenebilir altyapı sunar. SSD diskler, hızlı performans sağlar.</p>\n\n<h3>Hosting Altyapı Özellikleri</h3>\n\n<p>Sunucular, Türkiye'de konumlandırılır. Düşük ping süreleri elde edilir. Günlük otomatik yedekleme yapılır. DDoS koruması aktif tutulur. Firewall güvenliği sağlanır. Uptime garantisi %99.9 olur. Teknik destek 7/24 verilir.</p>\n\n<p>SSL sertifikası, <strong>ücretsiz</strong> sağlanır. HTTPS protokolü aktif edilir. Veri şifreleme yapılır. Güvenlik uyarıları önlenir. Arama motoru sıralaması iyileştirilir. Müşteri güveni artırılır. Kurumsal e-posta hesapları oluşturulur. Spam filtreleme aktif edilir.</p>",
+    "features": [
+      "Domain tescil - .com.tr, .com, .net uzantıları",
+      "Web hosting - Hızlı ve güvenilir sunucular",
+      "SSL sertifikası - Ücretsiz güvenlik sertifikası",
+      "Kurumsal e-posta - Profesyonel e-posta hesapları",
+      "Otomatik yedekleme - Günlük veri yedekleme",
+      "DDoS koruması - Saldırı önleme sistemi",
+      "7/24 teknik destek - Sürekli yardım hizmeti",
+      "Uptime garantisi - %99.9 çalışma süresi"
+    ],
+    "seo": {
+      "title": "Domain ve Hosting Hizmetleri",
+      "description": "Darıca'da domain tescil ve hosting hizmetleri. Alan adı kayıt, web hosting, SSL sertifikası ve kurumsal e-posta çözümleri güvenilir altyapılarla sunulur.",
+      "keywords": [
+        "domain darıca",
+        "hosting darıca",
+        "alan adı tescil",
+        "web hosting"
+      ]
+    }
+  }
+]

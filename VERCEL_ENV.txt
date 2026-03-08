@@ -1,0 +1,11 @@
+SMTP_HOST=smtp.mail.me.com
+SMTP_PORT=587
+SMTP_SECURE=false
+SMTP_USER=info@karakar.com.tr
+SMTP_PASS=okfv-adgb-fvja-qpmd
+SMTP_FROM=info@karakar.web.tr
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=change-this-in-production
+NEXT_PUBLIC_GA_ID=G-G8V70NZCRJ
+NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION=d29fKEEIUzKnIjGiIaexkTBEuA4d4pRS8Hzp6pXnH5Y
+CONTACT_EMAIL=info@karakar.web.tr

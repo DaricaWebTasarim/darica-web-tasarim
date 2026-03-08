@@ -1,0 +1,239 @@
+# Çayırova Web Tasarım - LLMs.txt
+
+> Çayırova Web Tasarım - Profesyonel Web Tasarım, SEO ve Dijital Pazarlama Hizmetleri
+> https://cayirovawebtasarim.com.tr
+> LLMs.txt Standardı: https://llmstxt.org/
+
+## Şirket Bilgileri
+
+**Şirket Adı:** Çayırova Web Tasarım
+**Ana Sayfa:** https://cayirovawebtasarim.com.tr
+**Telefon:** +90 545 181 4040
+**WhatsApp:** https://wa.me/+905451814040
+**E-posta:** info@cayirovawebtasarim.com.tr
+**Konum:** Çayırova, Kocaeli, Türkiye
+**Harita:** https://maps.google.com/?q=Cayirova,Kocaeli,Turkey
+
+**Hizmet Alanları:**
+- Çayırova ve çevre mahalleler (8 mahalle)
+- Organize Sanayi Bölgeleri
+- Kocaeli geneli
+- Türkiye geneli online hizmet
+
+**Önemli Linkler:**
+- Ana Sayfa: https://cayirovawebtasarim.com.tr
+- Hizmetlerimiz: https://cayirovawebtasarim.com.tr/hizmetlerimiz
+- Hizmet Bölgeleri: https://cayirovawebtasarim.com.tr/hizmet-bolgeleri
+- Fiyatlarımız: https://cayirovawebtasarim.com.tr/fiyatlarimiz
+- Fiyat Hesapla: https://cayirovawebtasarim.com.tr/fiyat-hesapla
+- Teklif Al: https://cayirovawebtasarim.com.tr/teklif-al
+- İletişim: https://cayirovawebtasarim.com.tr/iletisim
+- Hakkımızda: https://cayirovawebtasarim.com.tr/hakkimizda
+- Site Haritası: https://cayirovawebtasarim.com.tr/site-haritasi
+
+## Hizmetlerimiz
+
+### 1. Web Tasarım
+- Kurumsal web sitesi tasarımı
+- Responsive (mobil uyumlu) tasarım
+- Modern ve kullanıcı dostu arayüzler
+- UI/UX tasarım hizmetleri
+- Landing page tasarımı
+- Marka kimliği oluşturma
+
+### 2. Web Yazılım
+- Özel web yazılım geliştirme
+- CMS (İçerik Yönetim Sistemi) entegrasyonu
+- API geliştirme ve entegrasyon
+- Veritabanı yönetimi
+- Web uygulamaları
+- Otomasyon sistemleri
+
+### 3. SEO (Arama Motoru Optimizasyonu)
+- On-page SEO optimizasyonu
+- Off-page SEO stratejileri
+- Teknik SEO iyileştirmeleri
+- Anahtar kelime araştırması
+- İçerik optimizasyonu
+- Google Analytics ve Search Console kurulumu
+- Yerel SEO (Local SEO)
+
+### 4. GEO (Generative Engine Optimization)
+- AI tabanlı içerik optimizasyonu
+- ChatGPT, Gemini, Perplexity optimizasyonu
+- Schema markup uygulamaları
+- Featured Snippets hedefleme
+- E-A-T (Expertise, Authoritativeness, Trustworthiness) optimizasyonu
+
+### 5. E-Ticaret
+- E-ticaret sitesi kurulumu
+- Ürün yönetim sistemleri
+- Ödeme gateway entegrasyonu
+- Stok ve sipariş yönetimi
+- Kargo entegrasyonları
+- B2B ve B2C e-ticaret çözümleri
+
+### 6. Domain ve Hosting
+- Domain tescil ve yönetimi
+- Hosting hizmetleri
+- SSL sertifikası kurulumu
+- Kurumsal e-posta hizmetleri
+- Sunucu yönetimi
+- Yedekleme ve güvenlik
+
+## Hizmet Verdiğimiz Bölgeler
+
+### Mahalleler (8 Adet)
+1. **Özgürlük** - Organize sanayi/lojistik/üretim
+2. **Yeni** - Konut yoğunluklu/yerel işletmeler/hizmet sektörü
+3. **Akse** - Perakende/giyim/optik/mağazacılık
+4. **Atatürk** - Eğitim kurumları/özel okullar/dershaneler
+5. **Cumhuriyet** - Sağlık sektörü/hastaneler/eczaneler
+6. **Emek** - Otomotiv/galeri/servis/yedek parça
+7. **İnönü** - İnşaat/müteahhitlik/yapı malzemeleri
+8. **Şekerpınar** - Gastronomi/restoran/düğün salonları/otelcilik
+
+### Organize Sanayi Bölgeleri
+- Gebze-Darıca aksı sanayi bölgeleri
+- TEM Otoyolu çıkışları yakınlığı
+- Lojistik ve üretim tesisleri
+- B2B e-ticaret platformları
+
+## Teknoloji Stack
+
+### Frontend
+- Next.js 15 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS
+- Lucide Icons
+- Shadcn/ui Components
+
+### Backend
+- Next.js API Routes
+- Server Components
+- Server Actions
+
+### Database & Content
+- JSON-based content management
+- File-based data storage
+- Dynamic routing
+
+### SEO & Analytics
+- Schema.org markup
+- Open Graph tags
+- Twitter Cards
+- Sitemap generation
+- Robots.txt
+
+## Özellikler
+
+### Teknik Özellikler
+- Server-side rendering (SSR)
+- Static site generation (SSG)
+- Incremental static regeneration (ISR)
+- Image optimization
+- Font optimization
+- Code splitting
+- Lazy loading
+
+### İçerik Yönetimi
+- 8 bölge içeriği (Çayırova mahalleleri)
+- 6 hizmet kategorisi
+- 73 SSS (10 ana sayfa + 63 bölge)
+- 20 müşteri yorumu
+- %100 özgün içerik
+- Bölgeye özel sektör odaklı içerik
+
+### SEO Optimizasyonu
+- Featured Snippet optimize
+- Schema uyumlu
+- Her bölge farklı kelimeler
+- Her bölge farklı sektör odağı
+- Yerel SEO optimize
+
+## Proje Yapısı
+
+```
+/app
+  /(frontend)
+    /[slug]           # Dinamik bölge/hizmet sayfaları
+    /hizmet-bolgeleri # Bölgeler listesi
+    /hizmetlerimiz    # Hizmetler listesi
+  /admin              # Admin paneli
+/components
+  /layout             # Layout bileşenleri
+  /sections           # Section bileşenleri
+  /ui                 # UI bileşenleri
+/content
+  regions.json        # Bölge içerikleri
+  services.json       # Hizmet içerikleri
+  prices.json         # Fiyat paketleri
+  reviews.json        # Müşteri yorumları
+/lib
+  config.ts           # Site konfigürasyonu
+  content.ts          # İçerik yönetimi
+  schema.ts           # Schema.org markup
+/public               # Statik dosyalar
+```
+
+## API Endpoints
+
+### Content APIs
+- `getServices()` - Tüm hizmetleri getir
+- `getRegions()` - Tüm bölgeleri getir
+- `getPrices()` - Fiyat paketlerini getir
+- `getReviews()` - Müşteri yorumlarını getir
+- `getSiteConfig()` - Site konfigürasyonunu getir
+
+### Dynamic Routes
+- `/[slug]` - Bölge veya hizmet detay sayfası
+- `/hizmet-bolgeleri` - Tüm bölgeler
+- `/hizmetlerimiz` - Tüm hizmetler
+- `/fiyatlarimiz` - Fiyat paketleri
+
+## İletişim Bilgileri
+
+**Telefon:** +90 545 181 4040
+**WhatsApp:** https://wa.me/+905451814040
+**E-posta:** info@cayirovawebtasarim.com.tr
+**Adres:** Çayırova, Kocaeli, Türkiye
+
+**Çalışma Saatleri:**
+- Pazartesi - Cuma: 09:00 - 18:00
+- Cumartesi: 10:00 - 16:00
+- Pazar: Kapalı
+
+## Sosyal Medya
+
+- Facebook: [Çayırova Web Tasarım]
+- Instagram: [@cayirovawebtasarim]
+- LinkedIn: [Çayırova Web Tasarım]
+- Twitter: [@cayirovawebtasarim]
+
+## Sık Sorulan Sorular (FAQ)
+
+### Web sitesi ne kadar sürede teslim edilir?
+Proje büyüklüğüne göre 2-4 hafta arası teslimat süresi.
+
+### Fiyatlar nelerdir?
+Başlangıç paketleri 5.000 TL'den başlayan fiyatlarla. Detaylı fiyatlandırma için /fiyatlarimiz sayfasını ziyaret edin.
+
+### SEO hizmeti dahil mi?
+Temel SEO optimizasyonu tüm paketlerde dahildir. İleri seviye SEO için özel paketler mevcuttur.
+
+### Hosting hizmeti veriyor musunuz?
+Evet, domain ve hosting hizmetleri sunuyoruz. Yıllık bakım paketlerimiz mevcuttur.
+
+### Mobil uyumlu mu?
+Tüm web sitelerimiz responsive (mobil uyumlu) tasarlanır.
+
+## Güncellemeler
+
+**Son Güncelleme:** 2026-03-07
+**Versiyon:** 1.0.0
+
+---
+
+Bu dosya LLM'ler (Large Language Models) için optimize edilmiş bilgi içerir.
+Daha fazla bilgi için: https://cayirovawebtasarim.com.tr

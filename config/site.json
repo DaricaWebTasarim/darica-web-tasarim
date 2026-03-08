@@ -1,0 +1,28 @@
+{
+  "site": {
+    "name": "Darıca Web Tasarım",
+    "domain": "daricawebtasarim.com",
+    "district": "Darıca",
+    "city": "Kocaeli"
+  },
+  "contact": {
+    "phone": "0545 181 4040",
+    "email": "info@daricawebtasarim.com",
+    "whatsapp": "https://wa.me/905451814040?text=Merhaba",
+    "address": "Fevzi Çakmak, Aliye Sk. No:14, 41700 Darıca / Kocaeli"
+  },
+  "seo": {
+    "metaTitle": "Darıca Web Tasarım ve Kurumsal Site ve SEO Çözümleri - 2026",
+    "metaDescription": "",
+    "keywords": [
+      ""
+    ]
+  },
+  "analytics": {
+    "googleAnalytics": "G-M8TXZ09JM6",
+    "googleTagManager": ""
+  },
+  "searchConsole": {
+    "verificationCode": "Q-n6N_k1cwTYwoG3Xh-xQAgn2zIJ07MddeFHogieKoE"
+  }
+}
